@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+<h1 align="center">Hi 👋, I'm Dipak Jagade</h1>
+<h3 align="center">Full Stack MERN Developer</h3>
+
+<p align="center">
+Building scalable web applications, solving real-world problems, and continuously learning new technologies.
+</p>
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/dipak-jagade-bb4800300/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/dipak_jagade) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dipakjagade2005@gmail.com) 
 
